@@ -3,7 +3,7 @@
 Наразі Hryvna Today API використовує два рівні авторизації:
 
 1. [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication), тобто ім'я користувача і пароль
-2. Передавання параметру access_token у GET запит
+2. Передавання параметру access_token у запит GET
 
 Базовий запит, на якому можна протестувати доступ, виглядає так:
 
@@ -21,10 +21,10 @@
 
 Він включає у себе:
 
-* user, password, token: [параметри авторизації](https://github.com/dontgiveafish/hryvna-today/wiki/API:-Авторизація-і-тестовий-запит)
+* user, password, token: параметри авторизації
 * version: версія API, наразі єдине можливе значення цього параметру це **v1**
 * action: можливі дії
-* params and values: параметри і значення у канонічному вигляді
+* params, values: параметри і значення у канонічному вигляді
 
 ## Доступні дії
 
